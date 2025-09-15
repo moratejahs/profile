@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm a Software Engineer passionate about functionality and performance.
+Hi 👋, I'm a Jahs.
 
 
 ## 🌐 Socials:
